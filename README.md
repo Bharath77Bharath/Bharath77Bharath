@@ -1,61 +1,53 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Bharath77Bharath/Bharath77Bharath/main/banner.png" alt="Bharath L banner" />
-</p>
-
 <div align="center">
 
 # BHARATH L
-### Software Engineer
-#### Java • Spring Boot • AWS • Docker
-##### Building Cloud Native Systems
+
+**Software Engineer** · Building Cloud Native Systems
+
+<p>
+  <img alt="Java" src="https://img.shields.io/badge/Java-0A101F?style=flat-square&logo=java&logoColor=22D3EE" />
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-0A101F?style=flat-square&logo=springboot&logoColor=10B981" />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-0A101F?style=flat-square&logo=amazonaws&logoColor=22D3EE" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-0A101F?style=flat-square&logo=docker&logoColor=22D3EE" />
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/bharath-lenin-3b53a9257/">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:it.bharathlenin@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/Email-0A101F?style=flat-square&logo=gmail&logoColor=10B981&labelColor=0A101F" />
+  </a>
+</p>
 
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-0A101F?style=for-the-badge&logo=java&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Spring_Boot-0A101F?style=for-the-badge&logo=springboot&logoColor=10B981" />
-  <img src="https://img.shields.io/badge/AWS-0A101F?style=for-the-badge&logo=amazonaws&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Docker-0A101F?style=for-the-badge&logo=docker&logoColor=22D3EE" />
-</p>
 
----
-
-## 👋 About Me
+## About Me
 
 I'm Bharath, a Java backend and cloud-focused engineer who enjoys building scalable, production-style systems with Spring Boot, AWS, Docker, PostgreSQL, and CI/CD.
 
-- ☁️ Cloud Infrastructure Intern at Precision Infomatic
-- 🔥 Building cloud-native backend systems and automation workflows
-- 🧠 Focused on Java, Spring Boot, REST APIs, authentication, and scalable architecture
-- 🐳 Working with Docker, Terraform, GitHub Actions, Linux, and AWS services
-- 📚 Practicing DSA and system design regularly
-- 🚀 Exploring AI-assisted development and LLM applications
+- Cloud Infrastructure Intern at Precision Infomatic
+- Building cloud-native backend systems and automation workflows
+- Focused on Java, Spring Boot, REST APIs, authentication, and scalable architecture
+- Working with Docker, Terraform, GitHub Actions, Linux, and AWS services
+- Practicing DSA and system design regularly
+- Exploring AI-assisted development and LLM applications
 
----
+## Tech Stack
 
-## ⚡ Tech Stack
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Java, Python, SQL |
+| **Frontend** | React, HTML, CSS, Tailwind CSS |
+| **Backend / DB** | Spring Boot, JPA/Hibernate, REST APIs, Spring Security, Spring AI, PostgreSQL, Firebase NoSQL |
+| **Cloud & DevOps** | AWS (IAM, EC2, EBS, Security Groups, Elastic IP), Docker, Linux, CI/CD, Terraform, GitHub Actions |
+| **Tools** | Git, GitHub, Maven, Postman, Swagger-UI, n8n |
 
-**Languages:** Java, Python, SQL  
-**Frontend:** React, HTML, CSS, Tailwind CSS  
-**Backend / DB:** Spring Boot, JPA/Hibernate, REST APIs, Spring Security, Spring AI, PostgreSQL, Firebase NoSQL  
-**Cloud & DevOps:** AWS (IAM, EC2, EBS, Security Groups, Elastic IP), Docker, Linux, CI/CD, Terraform, GitHub Actions  
-**Tools:** Git, GitHub, Maven, Postman, Swagger-UI, n8n
-
----
-
-## ☁️ Cloud & DevOps
-
-- AWS IAM, EC2, VPC, S3, RDS, CloudWatch, Route 53, ALB, ASG, CloudFront, Lambda, CloudTrail
-- Dockerized application deployments
-- GitHub Actions pipelines
-- Terraform infrastructure workflows
-- Linux and networking fundamentals
-
----
-
-## 🏗 Featured Projects
+## Featured Projects
 
 ### CommerceCore Cloud Platform
+
 Cloud-native ecommerce backend built with Java 21, Spring Boot, JPA/Hibernate, PostgreSQL, Docker Compose, and AWS EC2.
 
 - JWT authentication
@@ -64,6 +56,7 @@ Cloud-native ecommerce backend built with Java 21, Spring Boot, JPA/Hibernate, P
 - Docker deployment with persistent storage
 
 ### MaxxGym
+
 Gym management web app built with React, Firebase Auth, and Firestore.
 
 - Role-based trainer/member access
@@ -71,15 +64,22 @@ Gym management web app built with React, Firebase Auth, and Firestore.
 - Replaced paper workout cards with a digital workflow
 
 ### HydroTechGrow
+
 Smart hydroponics system with ESP32, Blynk, Python image processing, and IoT sensors.
 
 - Real-time monitoring of temperature, humidity, and pH
 - Automated plant disease detection
 - IEEE publication at ICCCT'25
 
----
+## Cloud & DevOps
 
-## 🏆 Achievements
+- AWS IAM, EC2, VPC, S3, RDS, CloudWatch, Route 53, ALB, ASG, CloudFront, Lambda, CloudTrail
+- Dockerized application deployments
+- GitHub Actions pipelines
+- Terraform infrastructure workflows
+- Linux and networking fundamentals
+
+## Achievements
 
 - Winner — Sairam SDG Solveathon 3.0
 - Runner-Up — Sairam SDG Innovathon 3.0
@@ -88,9 +88,18 @@ Smart hydroponics system with ESP32, Blynk, Python image processing, and IoT sen
 - 170+ LeetCode problems solved
 - 70+ GeeksforGeeks problems solved
 
----
+### Coding Profiles
 
-## 🐍 Contribution Snake
+<p align="left">
+  <a href="https://leetcode.com/u/Bharath77Bharath/">
+    <img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-0A101F?style=flat-square&logo=leetcode&logoColor=22D3EE" />
+  </a>
+  <a href="https://www.geeksforgeeks.org/profile/itbharatqzzr">
+    <img alt="GeeksforGeeks" src="https://img.shields.io/badge/GeeksforGeeks-0A101F?style=flat-square&logo=geeksforgeeks&logoColor=10B981" />
+  </a>
+</p>
+
+## Contribution Snake
 
 <p align="center">
   <picture>
@@ -100,36 +109,6 @@ Smart hydroponics system with ESP32, Blynk, Python image processing, and IoT sen
   </picture>
 </p>
 
----
-
-## 🧠 Coding Profiles
-
 <p align="center">
-  <a href="https://leetcode.com/u/Bharath77Bharath/">
-    <img src="https://img.shields.io/badge/LeetCode-0A101F?style=for-the-badge&logo=leetcode&logoColor=22D3EE" />
-  </a>
-  <a href="https://www.geeksforgeeks.org/profile/itbharatqzzr">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-0A101F?style=for-the-badge&logo=geeksforgeeks&logoColor=10B981" />
-  </a>
-</p>
-
----
-
-## 📫 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/bharath-lenin-3b53a9257/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:it.bharathlenin@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" />
-  </a>
-</p>
-
----
-
-## 👀 Visitor Counter
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Bharath77Bharath&style=for-the-badge&color=22D3EE" />
+  <img alt="Visitor counter" src="https://komarev.com/ghpvc/?username=Bharath77Bharath&style=flat-square&color=22D3EE" />
 </p>
